@@ -289,7 +289,7 @@ export default function MTDITSAPage() {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
               >
-                Are You Ready for{" "}
+                Are You Compliant with{" "}
                 <span style={{ color: "#D3B267" }}>Making Tax Digital?</span>
               </motion.h1>
 
@@ -300,9 +300,10 @@ export default function MTDITSAPage() {
                 className="text-lg md:text-xl leading-relaxed mb-10"
                 style={{ color: "rgba(255,255,255,0.75)" }}
               >
-                The UK tax system is changing. Making Tax Digital for Income Tax Self Assessment (MTD ITSA)
-                will require many self-employed individuals and landlords to keep digital records and submit
-                quarterly updates to HMRC using compatible software.
+                The UK tax system has changed. Since April 2026, Making Tax Digital for Income Tax Self
+                Assessment (MTD ITSA) has required qualifying self-employed individuals and landlords to keep
+                digital records and submit quarterly updates to HMRC using compatible software. The next phase
+                arrives in April 2027.
               </motion.p>
 
               <motion.div
@@ -364,9 +365,11 @@ export default function MTDITSAPage() {
 
             <div className="space-y-6 text-base leading-relaxed" style={{ color: "#475569" }}>
               <p>
-                The UK tax system is changing. Making Tax Digital for Income Tax Self Assessment (MTD ITSA) will require
-                many self-employed individuals and landlords to keep digital records and submit quarterly updates to HMRC
-                using compatible software. If you currently submit a Self Assessment tax return, these changes may affect you.
+                The UK tax system has changed. Since April 2026, Making Tax Digital for Income Tax Self Assessment
+                (MTD ITSA) has required qualifying self-employed individuals and landlords — those with annual business
+                or property income over £50,000 — to keep digital records and submit quarterly updates to HMRC using
+                compatible software. From April 2027, the rules extend to those with income over £30,000. If you
+                currently submit a Self Assessment tax return, these changes may affect you.
               </p>
             </div>
           </motion.div>
@@ -389,12 +392,12 @@ export default function MTDITSAPage() {
               className="text-3xl md:text-4xl font-bold mb-8 leading-tight"
               style={{ color: "#1A2B2E" }}
             >
-              Who Will Be Affected?
+              Who Is Affected?
             </h2>
 
             <div className="space-y-6 text-base leading-relaxed" style={{ color: "#475569" }}>
               <p>
-                From April 2026, MTD ITSA will apply to individuals with annual business or property income over £50,000.
+                Since April 2026, MTD ITSA has applied to individuals with annual business or property income over £50,000.
                 From April 2027, it will apply to those with income over £30,000.
               </p>
 
@@ -435,12 +438,12 @@ export default function MTDITSAPage() {
               className="text-3xl md:text-4xl font-bold mb-8 leading-tight"
               style={{ color: "#1A2B2E" }}
             >
-              What Will Change?
+              What Has Changed?
             </h2>
 
             <div className="space-y-6 text-base leading-relaxed" style={{ color: "#475569" }}>
               <p>
-                Instead of submitting one annual tax return, you will need to:
+                Instead of submitting one annual tax return, you now need to:
               </p>
 
               <ul className="space-y-4 ml-4">
@@ -532,12 +535,12 @@ export default function MTDITSAPage() {
               className="text-2xl md:text-3xl font-bold mb-6 leading-tight"
               style={{ color: "#0E5D6B" }}
             >
-              Get Ready Now
+              Get Ready for the Next Phase
             </h2>
             <p className="text-base leading-relaxed mb-6" style={{ color: "#475569" }}>
               The earlier you prepare, the easier the transition will be.
-              If you think MTD ITSA may affect you, contact us today for expert advice
-              and ensure you&apos;re fully prepared for the changes ahead.
+              If you think MTD ITSA applies to you — or will from April 2027 — contact us today for expert advice
+              and ensure you&apos;re fully prepared for the next phase.
             </p>
             <a
               href="/contact"

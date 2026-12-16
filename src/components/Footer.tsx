@@ -118,10 +118,10 @@ export default function Footer() {
               }}
             >
               <div className="text-sm font-semibold text-white mb-1">
-                MTD ITSA - Prepared for MTD
+                MTD-ITSA – Are You Compliant?
               </div>
               <div className="text-xs mb-3" style={{ color: "rgba(255,255,255,0.5)" }}>
-                Are you prepared for Making Tax Digital? Get ready now before April 2026.
+                Making Tax Digital has been mandatory for qualifying self-employed individuals and landlords since April 2026. Stay compliant and prepare for the next phase with our expert support.
               </div>
               <a
                 href="/mtd-itsa"

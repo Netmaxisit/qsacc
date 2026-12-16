@@ -61,10 +61,6 @@ export default function RootLayout({
       <body className="min-h-full" suppressHydrationWarning>
         <LocalBusinessJsonLd />
         {children}
-        <script
-          src="https://api.elvorastrategies.com/widget.js"
-          data-client="qsaccountants"
-        />
       </body>
     </html>
   );
