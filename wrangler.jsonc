@@ -17,5 +17,36 @@
       "database_name": "qsacc",
       "database_id": "d972f4cf-915d-40e6-bf4a-ab6ed2db5e9c"
     }
-  ]
+  ],
+  "env": {
+    "staging": {
+      "name": "qsacc-staging",
+      "main": ".open-next/worker.js",
+      "compatibility_date": "2026-07-28",
+      "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
+      "assets": {
+        "directory": ".open-next/assets",
+        "binding": "ASSETS"
+      },
+      "observability": {
+        "enabled": true
+      },
+      "vars": {
+        "NEXT_PUBLIC_SITE_URL": "https://staging.qsaccountants.co.uk"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "qsacc-staging",
+          "database_id": "0361872e-e01b-41cd-b208-5f3e4650efc3"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "staging.qsaccountants.co.uk",
+          "custom_domain": true
+        }
+      ]
+    }
+  }
 }

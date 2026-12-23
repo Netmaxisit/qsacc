@@ -11,6 +11,7 @@
     "gallery:sync": "bash scripts/sync-gallery-manifest.sh",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "deploy:staging": "opennextjs-cloudflare build && opennextjs-cloudflare deploy --env staging",
     "cf:secrets": "bash scripts/cf-secrets-from-env.sh",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "db:migrate": "wrangler d1 execute qsacc --remote --file=db/schema.sql",
