@@ -3,7 +3,10 @@
   "name": "qsacc",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-07-28",
-  "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
+  "compatibility_flags": [
+    "nodejs_compat",
+    "nodejs_compat_populate_process_env"
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -23,7 +26,10 @@
       "name": "qsacc-staging",
       "main": ".open-next/worker.js",
       "compatibility_date": "2026-07-28",
-      "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
+      "compatibility_flags": [
+        "nodejs_compat",
+        "nodejs_compat_populate_process_env"
+      ],
       "assets": {
         "directory": ".open-next/assets",
         "binding": "ASSETS"
@@ -39,12 +45,6 @@
           "binding": "DB",
           "database_name": "qsacc-staging",
           "database_id": "0361872e-e01b-41cd-b208-5f3e4650efc3"
-        }
-      ],
-      "routes": [
-        {
-          "pattern": "staging.qsaccountants.co.uk",
-          "custom_domain": true
         }
       ]
     }
