@@ -38,7 +38,7 @@
         "enabled": true
       },
       "vars": {
-        "NEXT_PUBLIC_SITE_URL": "https://staging.qsaccountants.co.uk"
+        "NEXT_PUBLIC_SITE_URL": "https://qsacc-staging.netmaxisuk.workers.dev"
       },
       "d1_databases": [
         {
